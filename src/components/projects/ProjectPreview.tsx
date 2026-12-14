@@ -54,7 +54,7 @@ function EventsPreview() {
       </div>
       <div className="mt-4 rounded-xl border border-white/10 bg-slate-950/60 p-3">
         <div className="flex items-center justify-between text-[9px] text-slate-400"><span>ATTENDEE WORKFLOW</span><ClipboardList size={13} className="text-cyan-300" /></div>
-        {["Event discovery", "Registration & tickets", "Check-in & reports"].map((label, i) => (
+        {["Event discovery", "Registration & tickets", "Check-in & reports"].map((label) => (
           <div key={label} className="mt-3 flex items-center gap-2 text-[10px] text-slate-200">
             <CheckCircle2 size={13} className="text-emerald-300" /> {label}
           </div>
