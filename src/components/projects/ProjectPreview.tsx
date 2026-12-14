@@ -130,16 +130,32 @@ function SystemsPreview() {
 }
 
 export default function ProjectPreview({ variant }: Props) {
+  let content;
+
   switch (variant) {
     case "storefront":
-      return <StorefrontPreview />;
+      content = <StorefrontPreview />;
+      break;
     case "events":
-      return <EventsPreview />;
+      content = <EventsPreview />;
+      break;
     case "venueflow":
-      return <VenueFlowPreview />;
+      content = <VenueFlowPreview />;
+      break;
     case "learning":
-      return <LearningPreview />;
+      content = <LearningPreview />;
+      break;
     case "systems":
-      return <SystemsPreview />;
+      content = <SystemsPreview />;
+      break;
   }
+
+  return (
+    <div className="relative h-full">
+      {content}
+      <span className="absolute bottom-3 right-3 rounded-md border border-white/10 bg-black/65 px-2 py-1 text-[8px] font-semibold uppercase tracking-[0.16em] text-slate-300 backdrop-blur">
+        Illustrative preview
+      </span>
+    </div>
+  );
 }

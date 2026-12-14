@@ -169,7 +169,6 @@ export const projects: Project[] = [
       "UTECH Learning Hub presents technical topics through short, structured visual lessons. It is part of the wider UTECH learning initiative and is designed to make foundational technology concepts easier to explore.",
     preview: "learning",
     gallery: [],
-    github: "https://github.com/utech0201-debug/utech-official-website",
     demo: "https://utech-lms.vercel.app",
     technologies: ["React", "Vite", "JavaScript", "CSS", "Networking", "Cybersecurity"],
     features: [
