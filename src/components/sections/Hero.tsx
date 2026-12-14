@@ -1,7 +1,8 @@
 "use client";
 
 import { motion } from "framer-motion";
-import { ArrowDown, ArrowUpRight, Download, Github, Linkedin } from "lucide-react";
+import { ArrowDown, ArrowUpRight, Download } from "lucide-react";
+import { SiGithub, SiLinkedin } from "react-icons/si";
 import ProfileCard from "./ProfileCard";
 
 export default function Hero() {
@@ -59,10 +60,10 @@ export default function Hero() {
               <Download size={15} /> Download CV
             </a>
             <a href="https://github.com/utech0201-debug" target="_blank" rel="noopener noreferrer" aria-label="GitHub profile" className="transition hover:text-white">
-              <Github size={17} />
+              <SiGithub size={17} />
             </a>
             <a href="https://www.linkedin.com/in/Utech0201" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn profile" className="transition hover:text-white">
-              <Linkedin size={17} />
+              <SiLinkedin size={17} />
             </a>
             <a href="#about" className="inline-flex items-center gap-2 transition hover:text-white">
               More about me <ArrowDown size={14} />
