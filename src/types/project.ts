@@ -5,13 +5,6 @@ export type ProjectPreviewVariant =
   | "learning"
   | "systems";
 
-export type ProjectMetric = {
-  label: string;
-  value: string;
-  icon: string;
-  progress?: number;
-};
-
 export interface Project {
   id: number;
   slug: string;
@@ -32,13 +25,4 @@ export interface Project {
   lessons: string[];
   futurePlans: string[];
   timeline: string[];
-  stats?: {
-    linesOfCode: string;
-    components: number;
-    files: number;
-    duration: string;
-    performance: number;
-    version: string;
-    metrics?: ProjectMetric[];
-  };
 }

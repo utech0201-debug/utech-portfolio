@@ -13,18 +13,26 @@ interface ProjectStructuredDataProps {
   demo?: string;
 }
 
-function SafeJsonLd({ data }: { data: Record<string, unknown> }) {
+function SafeJsonLd({
+  data,
+}: {
+  data: Record<string, unknown>;
+}) {
   const json = JSON.stringify(data).replace(/</g, "\\u003c");
 
   return (
     <script
       type="application/ld+json"
-      dangerouslySetInnerHTML={{ __html: json }}
+      dangerouslySetInnerHTML={{
+        __html: json,
+      }}
     />
   );
 }
 
-export function PersonStructuredData({ siteUrl }: PersonStructuredDataProps) {
+export function PersonStructuredData({
+  siteUrl,
+}: PersonStructuredDataProps) {
   return (
     <SafeJsonLd
       data={{
@@ -32,20 +40,21 @@ export function PersonStructuredData({ siteUrl }: PersonStructuredDataProps) {
         "@type": "Person",
         name: "Oscar Dziedzorm (Utech)",
         url: siteUrl,
-        jobTitle: "Software Developer",
+        jobTitle: "Full-Stack Developer",
         description:
-          "Software developer building practical web applications and exploring Linux, networking, and security.",
+          "Full-Stack Developer specializing in Next.js, TypeScript, modern web applications and cybersecurity.",
         knowsAbout: [
-          "Web Development",
           "Next.js",
           "React",
           "TypeScript",
-          "PHP",
-          "MariaDB",
-          "Python",
-          "Linux",
-          "Networking",
+          "JavaScript",
+          "Tailwind CSS",
+          "Node.js",
+          "PostgreSQL",
+          "Prisma",
           "Cybersecurity",
+          "Networking",
+          "Linux",
         ],
         sameAs: [
           "https://github.com/utech0201-debug",

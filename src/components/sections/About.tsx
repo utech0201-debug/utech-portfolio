@@ -1,4 +1,4 @@
-import { Code2, GraduationCap, Network, ShieldCheck, Terminal } from "lucide-react";
+import { Code2, GraduationCap, Network, ShieldCheck } from "lucide-react";
 
 const focusAreas = [
   {

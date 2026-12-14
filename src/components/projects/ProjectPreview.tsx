@@ -4,7 +4,6 @@ import {
   CheckCircle2,
   ClipboardList,
   GraduationCap,
-  LayoutDashboard,
   Shirt,
   ShoppingBag,
   TerminalSquare,
