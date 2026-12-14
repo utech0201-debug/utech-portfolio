@@ -1,307 +1,59 @@
 "use client";
 
 import { motion } from "framer-motion";
-import {
-  Code2,
-  ShieldCheck,
-  MapPin,
-} from "lucide-react";
-
-import { SiGithub } from "react-icons/si";
+import { Code2, MapPin, ShieldCheck } from "lucide-react";
 import Image from "next/image";
 
 export default function ProfileCard() {
   return (
     <motion.div
-      initial={{
-        opacity: 0,
-        y: 40,
-      }}
-      animate={{
-        opacity: 1,
-        y: 0,
-      }}
-      transition={{
-        duration: 0.8,
-        delay: 0.2,
-      }}
+      initial={{ opacity: 0, y: 24 }}
+      animate={{ opacity: 1, y: 0 }}
+      transition={{ duration: 0.7, delay: 0.15 }}
       className="relative w-full max-w-sm"
     >
-      {/* Animated Glow */}
-
-      <div
-        className="
-          absolute
-          -inset-1
-          rounded-3xl
-          bg-gradient-to-r
-          from-blue-600
-          via-cyan-500
-          to-purple-600
-          opacity-40
-          blur-xl
-          animate-pulse
-        "
-      />
-
-      {/* Main Card */}
-
-      <div
-        className="
-          relative
-          overflow-hidden
-          rounded-3xl
-          border
-          border-white/10
-          bg-white/5
-          p-8
-          shadow-2xl
-          backdrop-blur-xl
-        "
-      >
-        {/* Status */}
-
-        <div
-          className="
-            mb-6
-            flex
-            justify-center
-          "
-        >
-          <span
-            className="
-              flex
-              items-center
-              gap-2
-              rounded-full
-              border
-              border-green-500/20
-              bg-green-500/10
-              px-4
-              py-2
-              text-sm
-              text-green-400
-            "
-          >
-            <span
-              className="
-                h-2
-                w-2
-                animate-pulse
-                rounded-full
-                bg-green-500
-              "
-            />
-
-            Available for Internship
+      <div className="absolute -inset-1 rounded-3xl bg-gradient-to-r from-blue-600/50 via-cyan-500/30 to-violet-600/40 opacity-60 blur-xl" />
+      <div className="relative overflow-hidden rounded-3xl border border-white/10 bg-slate-950/80 p-7 shadow-2xl backdrop-blur-xl sm:p-8">
+        <div className="mb-6 flex justify-center">
+          <span className="flex items-center gap-2 rounded-full border border-emerald-500/20 bg-emerald-500/10 px-4 py-2 text-xs font-medium text-emerald-300">
+            <span className="status-dot" /> Open to opportunities
           </span>
         </div>
 
-        {/* Avatar */}
-
-        <div
-          className="
-            relative
-            mx-auto
-            h-32
-            w-32
-            overflow-hidden
-            rounded-full
-            border-4
-            border-blue-500/30
-            shadow-lg
-          "
-        >
-          <Image
-            src="/profile.jpg"
-            alt="Oscar Dziedzorm"
-            fill
-            sizes="128px"
-            className="object-cover"
-          />
+        <div className="relative mx-auto h-32 w-32 overflow-hidden rounded-full border-4 border-blue-400/25 shadow-lg">
+          <Image src="/profile.jpg" alt="Oscar Dziedzorm" fill sizes="128px" className="object-cover" />
         </div>
 
-        {/* Identity */}
-
-        <div
-          className="
-            mt-6
-            text-center
-          "
-        >
-          <h3
-            className="
-              text-2xl
-              font-black
-              text-white
-            "
-          >
-            Oscar Dziedzorm
-          </h3>
-
-          <p
-            className="
-              mt-1
-              font-semibold
-              text-blue-400
-            "
-          >
-            Utech
-          </p>
-
-          <p
-            className="
-              mt-3
-              text-sm
-              text-gray-400
-            "
-          >
-            Full-Stack Developer
+        <div className="mt-6 text-center">
+          <h3 className="text-2xl font-black text-white">Oscar Dziedzorm</h3>
+          <p className="mt-1 font-semibold text-blue-300">Utech</p>
+          <p className="mt-3 text-sm leading-6 text-gray-400">
+            Software Developer
             <br />
-            &
-            Cybersecurity Enthusiast
+            Web Applications & Systems
           </p>
         </div>
 
-        {/* Location */}
-
-        <div
-          className="
-            mt-5
-            flex
-            justify-center
-          "
-        >
-          <span
-            className="
-              flex
-              items-center
-              gap-2
-              text-sm
-              text-gray-400
-            "
-          >
-            <MapPin size={16} />
-            Ghana
-          </span>
+        <div className="mt-6 flex items-center justify-center gap-2 text-sm text-gray-400">
+          <MapPin size={15} /> Ghana
         </div>
 
-        {/* Roles */}
-
-        <div
-          className="
-            mt-8
-            grid
-            grid-cols-2
-            gap-3
-          "
-        >
-          <div
-            className="
-              flex
-              items-center
-              gap-2
-              rounded-xl
-              border
-              border-white/10
-              bg-white/5
-              p-3
-              text-sm
-              text-gray-300
-            "
-          >
-            <Code2
-              size={18}
-              className="text-blue-400"
-            />
-
-            Dev
+        <div className="mt-7 grid grid-cols-2 gap-3">
+          <div className="flex items-center gap-2 rounded-xl border border-white/10 bg-white/[0.04] p-3 text-sm text-gray-300">
+            <Code2 size={17} className="text-blue-300" /> Development
           </div>
-
-          <div
-            className="
-              flex
-              items-center
-              gap-2
-              rounded-xl
-              border
-              border-white/10
-              bg-white/5
-              p-3
-              text-sm
-              text-gray-300
-            "
-          >
-            <ShieldCheck
-              size={18}
-              className="text-cyan-400"
-            />
-
-            Security
+          <div className="flex items-center gap-2 rounded-xl border border-white/10 bg-white/[0.04] p-3 text-sm text-gray-300">
+            <ShieldCheck size={17} className="text-cyan-300" /> Security
           </div>
         </div>
 
-        {/* Tech Stack */}
-
-        <div
-          className="
-            mt-6
-            flex
-            flex-wrap
-            justify-center
-            gap-2
-          "
-        >
-          {[
-            "Next.js",
-            "TypeScript",
-            "Tailwind",
-            "Node.js",
-            "Prisma",
-            "PostgreSQL",
-            "Kali Linux",
-          ].map((tech) => (
-            <span
-              key={tech}
-              className="
-                rounded-full
-                bg-blue-500/10
-                px-3
-                py-1
-                text-xs
-                text-blue-300
-              "
-            >
-              {tech}
+        <div className="mt-6 flex flex-wrap justify-center gap-2">
+          {["Next.js", "PHP", "MariaDB", "Python", "Linux", "Git"].map((technology) => (
+            <span key={technology} className="rounded-full border border-blue-400/10 bg-blue-400/[0.07] px-3 py-1 text-[11px] text-blue-200">
+              {technology}
             </span>
           ))}
         </div>
-
-        {/* GitHub */}
-
-        <a
-          href="https://github.com/utech0201-debug"
-          target="_blank"
-          rel="noopener noreferrer"
-          className="
-            mt-8
-            flex
-            items-center
-            justify-center
-            gap-2
-            rounded-xl
-            bg-white
-            px-5
-            py-3
-            font-semibold
-            text-black
-            transition
-            hover:scale-105
-          "
-        >
-          <SiGithub size={18} />
-          View GitHub
-        </a>
       </div>
     </motion.div>
   );
