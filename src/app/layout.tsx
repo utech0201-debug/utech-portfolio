@@ -15,46 +15,34 @@ const geistMono = Geist_Mono({
 
 export const metadata: Metadata = {
   title: {
-    default: "Utech | Full-Stack Developer",
+    default: "Utech | Software Developer",
     template: "%s | Utech",
   },
-
   description:
-    "Utech is a Full-Stack Developer specializing in Next.js, TypeScript, modern web applications and cybersecurity.",
-
+    "Oscar Dziedzorm (Utech) builds practical web applications and explores software systems, Linux, networking, and security.",
   keywords: [
     "Utech",
-    "Full Stack Developer",
-    "Next.js Developer",
-    "React Developer",
+    "Oscar Dziedzorm",
+    "Software Developer",
+    "Web Applications",
+    "Next.js",
+    "React",
     "TypeScript",
-    "Tailwind CSS",
-    "Cybersecurity",
+    "PHP",
+    "MariaDB",
+    "Python",
+    "Linux",
     "Ghana Developer",
   ],
-
-  authors: [
-    {
-      name: "Utech",
-    },
-  ],
-
+  authors: [{ name: "Oscar Dziedzorm" }],
   creator: "Utech",
-
-  metadataBase: new URL(
-    "https://utech-portfolio.vercel.app"
-  ),
-
+  metadataBase: new URL("https://utech-portfolio.vercel.app"),
   openGraph: {
-    title: "Utech | Full-Stack Developer",
-
+    title: "Utech | Software Developer",
     description:
-      "Building secure, scalable and modern digital experiences.",
-
+      "Practical web applications, systems exploration, and continuous learning.",
     url: "https://utech-portfolio.vercel.app",
-
     siteName: "Utech Portfolio",
-
     images: [
       {
         url: "/og-image.png",
@@ -63,20 +51,14 @@ export const metadata: Metadata = {
         alt: "Utech Portfolio",
       },
     ],
-
-    locale: "en_US",
-
+    locale: "en_GH",
     type: "website",
   },
-
   twitter: {
     card: "summary_large_image",
-
-    title: "Utech | Full-Stack Developer",
-
+    title: "Utech | Software Developer",
     description:
-      "Full-Stack Developer and Cybersecurity Enthusiast",
-
+      "Web applications, systems exploration, and continuous learning.",
     images: ["/og-image.png"],
   },
 };
@@ -88,18 +70,9 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en" data-scroll-behavior="smooth">
-      <body
-        className={`
-          ${geistSans.variable}
-          ${geistMono.variable}
-          antialiased
-        `}
-      >
+      <body className={`${geistSans.variable} ${geistMono.variable} antialiased`}>
         <Background />
-
-        <div className="relative z-10">
-          {children}
-        </div>
+        <div className="relative z-10">{children}</div>
       </body>
     </html>
   );
