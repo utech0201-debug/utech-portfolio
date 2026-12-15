@@ -88,20 +88,20 @@ lg:grid-cols-3
   repositories.map((repo: GithubRepository) => (
     <article
       key={repo.id}
-      className="rounded-3xl border border-slate-200 bg-slate-950/50 p-6 shadow-xl shadow-slate-950/10 transition hover:-translate-y-1 hover:border-blue-500 hover:bg-slate-950"
+      className="rounded-2xl border border-slate-200 bg-slate-950/50 p-5 shadow-xl shadow-slate-950/10 transition hover:-translate-y-1 hover:border-blue-500 hover:bg-slate-950"
     >
       <a
         href={repo.html_url}
         target="_blank"
         rel="noreferrer"
-        className="text-xl font-semibold text-white hover:text-blue-400"
+        className="text-lg font-semibold text-white hover:text-blue-400"
       >
         {repo.name}
       </a>
       {repo.description ? (
-        <p className="mt-4 text-slate-300">{repo.description}</p>
+        <p className="mt-3 text-sm leading-6 text-slate-300">{repo.description}</p>
       ) : null}
-      <div className="mt-4 flex flex-wrap gap-2 text-sm text-slate-400">
+      <div className="mt-3 flex flex-wrap gap-2 text-sm text-slate-400">
         {repo.language && (
           <span className="rounded-full bg-slate-800 px-3 py-1">
             {repo.language}
