@@ -74,11 +74,11 @@ mt-12
 
 grid
 
-gap-8
+gap-3
 
-md:grid-cols-2
+grid-cols-2
 
-lg:grid-cols-3
+lg:grid-cols-2
 "
 
 >
