@@ -73,11 +73,11 @@ export default async function GithubProjects() {
 
         grid
 
-        grid-cols-2
+        gap-8
 
-        gap-3
+        md:grid-cols-2
 
-        sm:gap-4
+        lg:grid-cols-3
         "
       >
 
