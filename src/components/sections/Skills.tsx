@@ -39,11 +39,11 @@ export default function Skills() {
           <span className="font-mono text-xs uppercase tracking-[0.18em] text-gray-600">Learning in progress</span>
         </div>
 
-        <div className="mt-10 grid grid-cols-2 gap-3 sm:gap-4">
+        <div className="mt-10 grid gap-4 md:grid-cols-2">
           {groups.map((group, index) => (
             <article
               key={group.title}
-              className="glass-card p-5 sm:p-6 transition duration-300 hover:-translate-y-1 hover:border-blue-400/25"
+              className="glass-card p-6 sm:p-7 transition duration-300 hover:-translate-y-1 hover:border-blue-400/25"
             >
               <div className="flex items-start justify-between gap-4">
                 <div>
@@ -55,9 +55,9 @@ export default function Skills() {
                   {group.skills.length} items
                 </span>
               </div>
-              <div className="mt-4 flex flex-wrap gap-2">
+              <div className="mt-6 flex flex-wrap gap-2">
                 {group.skills.map((skill) => (
-                  <span key={skill} className="rounded-lg border border-white/10 bg-white/[0.035] px-2.5 py-1.5 text-xs text-gray-300 transition hover:border-blue-400/25 hover:bg-blue-400/[0.08] hover:text-white">
+                  <span key={skill} className="rounded-lg border border-white/10 bg-white/[0.035] px-3 py-2 text-sm text-gray-300 transition hover:border-blue-400/25 hover:bg-blue-400/[0.08] hover:text-white">
                     {skill}
                   </span>
                 ))}
