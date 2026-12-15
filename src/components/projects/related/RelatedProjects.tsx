@@ -68,7 +68,7 @@ export default function RelatedProjects({ currentSlug }: Props) {
         </p>
       </div>
 
-      <div className="grid gap-4 md:grid-cols-2">
+      <div className="grid gap-8 md:grid-cols-2">
         {relatedProjects.map((project) => {
           const live = isLiveProject(project);
 
@@ -82,7 +82,7 @@ export default function RelatedProjects({ currentSlug }: Props) {
                 href={`/projects/${project.slug}`}
                 className="group block overflow-hidden rounded-3xl border border-white/10 bg-white/5 backdrop-blur-xl"
               >
-                <div className="relative h-44 overflow-hidden bg-slate-950">
+                <div className="relative h-60 overflow-hidden bg-slate-950">
                   {live ? (
                     <>
                       <iframe
@@ -124,9 +124,9 @@ export default function RelatedProjects({ currentSlug }: Props) {
                   )}
                 </div>
 
-                <div className="p-5">
+                <div className="p-7">
                   <div className="flex items-start justify-between gap-4">
-                    <h3 className="text-lg font-bold">{project.title}</h3>
+                    <h3 className="text-2xl font-bold">{project.title}</h3>
 
                     {live && (
                       <span className="shrink-0 rounded-full border border-emerald-400/20 bg-emerald-400/10 px-2.5 py-1 text-[10px] font-bold uppercase tracking-wider text-emerald-300">
@@ -135,11 +135,11 @@ export default function RelatedProjects({ currentSlug }: Props) {
                     )}
                   </div>
 
-                  <p className="mt-3 text-sm leading-6 text-gray-400">
+                  <p className="mt-4 leading-7 text-gray-400">
                     {project.description}
                   </p>
 
-                  <div className="mt-4 flex flex-wrap gap-1.5">
+                  <div className="mt-6 flex flex-wrap gap-2">
                     {project.technologies.slice(0, 4).map((tech) => (
                       <span
                         key={tech}
@@ -150,7 +150,7 @@ export default function RelatedProjects({ currentSlug }: Props) {
                     ))}
                   </div>
 
-                  <div className="mt-5 flex items-center gap-2 text-sm font-semibold text-blue-400">
+                  <div className="mt-8 flex items-center gap-2 font-semibold text-blue-400">
                     View Case Study
                     <ArrowRight
                       size={18}
