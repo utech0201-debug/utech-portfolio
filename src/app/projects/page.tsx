@@ -7,14 +7,14 @@ import { projects } from "@/data/projects";
 export const metadata: Metadata = {
   title: "Projects",
   description:
-    "Explore Utech's software engineering projects, experiments, cybersecurity work, and full-stack applications.",
+    "Explore Utech's software projects, full-stack applications, learning platforms, and practical systems work.",
   alternates: {
     canonical: "https://utech-portfolio.vercel.app/projects",
   },
   openGraph: {
     title: "Projects | Utech",
     description:
-      "Explore Utech's software engineering projects, experiments, cybersecurity work, and full-stack applications.",
+      "Explore Utech's software projects, full-stack applications, learning platforms, and practical systems work.",
     url: "https://utech-portfolio.vercel.app/projects",
     siteName: "Utech Portfolio",
     type: "website",
@@ -38,8 +38,8 @@ export default function ProjectsPage() {
             Projects built to learn, solve, and ship.
           </h1>
           <p className="mt-6 text-base leading-8 text-gray-400 sm:text-lg">
-            A focused view of Utech builds — from full-stack products and
-            learning platforms to banking systems and cybersecurity labs.
+            A focused view of Utech builds — from full-stack applications and
+            learning platforms to systems exploration and practical security labs.
           </p>
         </header>
 

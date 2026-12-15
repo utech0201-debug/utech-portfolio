@@ -29,16 +29,22 @@ export default function Contact() {
         body: JSON.stringify(form),
       });
 
-      const data = await res.json();
+      const data: { success?: boolean; error?: string } = await res
+        .json()
+        .catch(() => ({}));
 
-      if (data.success) {
-        setStatus("Message sent successfully 🚀");
-        setForm(initialForm);
-      } else {
-        setStatus(data.error ?? "Something went wrong.");
+      if (!res.ok || !data.success) {
+        throw new Error(data.error || "Unable to send your message right now.");
       }
-    } catch {
-      setStatus("Failed to send message. Please try again.");
+
+      setStatus("Message sent successfully 🚀");
+      setForm(initialForm);
+    } catch (error) {
+      setStatus(
+        error instanceof Error
+          ? error.message
+          : "Failed to send message. Please try again."
+      );
     } finally {
       setLoading(false);
     }
@@ -82,7 +88,11 @@ export default function Contact() {
           </div>
         </div>
 
-        <form onSubmit={handleSubmit} className="mx-auto mt-10 max-w-xl space-y-5">
+        <form
+          onSubmit={handleSubmit}
+          aria-busy={loading}
+          className="mx-auto mt-10 max-w-xl space-y-5"
+        >
           <label className="sr-only" htmlFor="contact-name">Your name</label>
           <input
             id="contact-name"

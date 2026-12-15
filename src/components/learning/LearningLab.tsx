@@ -152,6 +152,9 @@ export default function LearningLab() {
             </div>
 
             <div
+              role="status"
+              aria-live="polite"
+              aria-atomic="true"
               className="
                 rounded-full
                 border
@@ -162,7 +165,7 @@ export default function LearningLab() {
                 text-gray-400
               "
             >
-              {filteredVideos.length} shown
+              {filteredVideos.length} {filteredVideos.length === 1 ? "lesson" : "lessons"} shown
             </div>
           </motion.div>
 
@@ -230,6 +233,7 @@ export default function LearningLab() {
                   <button
                     key={category}
                     type="button"
+                    aria-pressed={isActive}
                     onClick={() => setActiveCategory(category)}
                     className={`
                       rounded-full

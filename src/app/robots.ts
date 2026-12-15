@@ -1,30 +1,13 @@
-import { MetadataRoute } from "next";
+import type { MetadataRoute } from "next";
 
+const SITE_URL = "https://utech-portfolio.vercel.app";
 
-export default function robots()
-: MetadataRoute.Robots {
-
-
-return {
-
-
-rules:{
-
-
-userAgent:"*",
-
-
-allow:"/",
-
-
-},
-
-
-sitemap:
-"https://utech-portfolio.vercel.app/sitemap.xml",
-
-
-};
-
-
+export default function robots(): MetadataRoute.Robots {
+  return {
+    rules: {
+      userAgent: "*",
+      allow: "/",
+    },
+    sitemap: `${SITE_URL}/sitemap.xml`,
+  };
 }

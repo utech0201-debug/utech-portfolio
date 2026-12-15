@@ -101,14 +101,14 @@ export default function ProjectSecurity({ project }: Props) {
               Security considerations
             </h2>
             <p className="mt-4 text-sm leading-7 text-slate-400 md:text-base">
-              Practical safeguards mapped to this project&apos;s architecture,
-              technologies, and path toward production.
+              Security topics to consider for this project&apos;s technologies and
+              architecture. These are engineering considerations, not a claim of a completed security audit.
             </p>
           </div>
 
           <div className="flex w-fit items-center gap-2 rounded-full border border-emerald-400/20 bg-emerald-500/10 px-4 py-2 text-xs font-semibold text-emerald-200">
             <ShieldCheck className="h-4 w-4 text-emerald-400" />
-            {considerations.length} security controls
+            {considerations.length} considerations
           </div>
         </div>
 
@@ -141,7 +141,7 @@ export default function ProjectSecurity({ project }: Props) {
 
                 <div className="mt-5 flex items-center gap-2 text-xs font-semibold uppercase tracking-[0.16em] text-emerald-400/60">
                   <CheckCircle2 className="h-3.5 w-3.5" />
-                  Engineering safeguard
+                  Area to review
                 </div>
               </article>
             );
@@ -154,13 +154,13 @@ export default function ProjectSecurity({ project }: Props) {
               Security posture
             </p>
             <p className="mt-2 text-sm font-semibold text-white">
-              Security-aware architecture with production hardening in mind.
+              Security considerations to review as the project evolves.
             </p>
           </div>
 
           <div className="flex items-center gap-2 text-xs font-bold uppercase tracking-[0.16em] text-emerald-400">
             <ShieldCheck className="h-4 w-4" />
-            Continuous consideration
+            Ongoing review
           </div>
         </div>
       </div>

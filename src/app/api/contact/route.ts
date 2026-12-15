@@ -1,8 +1,6 @@
 import { Resend } from "resend";
 import { z } from "zod";
 
-const resend = new Resend(process.env.RESEND_API_KEY);
-
 const contactSchema = z.object({
   name: z.string().trim().min(2).max(80),
   email: z.string().trim().email().max(254),
@@ -30,21 +28,33 @@ export async function POST(req: Request) {
       );
     }
 
-    const { name, email, message } = parsed.data;
-    const safeName = escapeHtml(name);
-    const safeEmail = escapeHtml(email);
-    const safeMessage = escapeHtml(message).replaceAll("\n", "<br />");
+    const apiKey = process.env.RESEND_API_KEY;
+    const contactEmail = process.env.CONTACT_EMAIL;
 
-    if (!process.env.RESEND_API_KEY || !process.env.CONTACT_EMAIL) {
+    if (!apiKey || !contactEmail) {
       return Response.json(
         { success: false, error: "Contact service is not configured." },
         { status: 503 }
       );
     }
 
+    // Use a verified sender in production. The Resend onboarding sender is a
+    // fallback for initial testing and is restricted by Resend's test-mode rules.
+    const fromEmail =
+      process.env.RESEND_FROM_EMAIL ||
+      "Portfolio Contact <onboarding@resend.dev>";
+
+    // Initialize Resend only after confirming the required environment variables.
+    // This allows builds and local previews to complete without email credentials.
+    const resend = new Resend(apiKey);
+    const { name, email, message } = parsed.data;
+    const safeName = escapeHtml(name);
+    const safeEmail = escapeHtml(email);
+    const safeMessage = escapeHtml(message).replaceAll("\n", "<br />");
+
     const { error } = await resend.emails.send({
-      from: "Portfolio Contact <onboarding@resend.dev>",
-      to: process.env.CONTACT_EMAIL,
+      from: fromEmail,
+      to: contactEmail,
       replyTo: email,
       subject: "Portfolio Contact from " + name,
       html: `

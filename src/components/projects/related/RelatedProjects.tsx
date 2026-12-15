@@ -1,5 +1,6 @@
 "use client";
 
+import Image from "next/image";
 import Link from "next/link";
 import { motion } from "framer-motion";
 import { ArrowRight, Radio } from "lucide-react";
@@ -100,16 +101,26 @@ export default function RelatedProjects({ currentSlug }: Props) {
                         LIVE PREVIEW
                       </div>
                     </>
-                  ) : (
+                  ) : project.image ? (
                     <>
-                      <img
+                      <Image
                         src={project.image}
                         alt={project.title}
-                        className="h-full w-full object-cover transition duration-700 group-hover:scale-110"
+                        fill
+                        sizes="(max-width: 768px) 100vw, 50vw"
+                        className="object-cover transition duration-700 group-hover:scale-110"
                       />
-
                       <div className="absolute inset-0 bg-gradient-to-t from-black/70 via-black/20 to-transparent" />
                     </>
+                  ) : (
+                    <div className="flex h-full flex-col justify-end bg-gradient-to-br from-slate-800 via-slate-900 to-blue-950 p-6">
+                      <p className="text-xs font-semibold uppercase tracking-[0.2em] text-blue-300">
+                        {project.category}
+                      </p>
+                      <h3 className="mt-2 text-2xl font-black text-white">
+                        {project.title}
+                      </h3>
+                    </div>
                   )}
                 </div>
 
