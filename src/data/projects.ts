@@ -65,7 +65,7 @@ export const projects: Project[] = [
     gallery: [],
     github: "https://github.com/utech0201-debug/event-management-system",
     demo: "https://event-management-system.ethiodeploy.app",
-    technologies: ["PHP", "MariaDB", "MySQL", "HTML", "CSS", "JavaScript", "Apache"],
+    technologies: ["PHP", "MariaDB", "HTML", "CSS", "JavaScript", "Apache"],
     features: [
       "Event discovery, filtering, and event detail pages",
       "Attendee registration and session-based authentication",
@@ -170,7 +170,7 @@ export const projects: Project[] = [
     preview: "learning",
     gallery: [],
     demo: "https://utech-lms.vercel.app",
-    technologies: ["React", "Vite", "JavaScript", "CSS", "Networking", "Cybersecurity"],
+    technologies: ["React", "Vite", "JavaScript", "CSS"],
     features: [
       "Structured technology lessons",
       "Networking and cybersecurity topics",
