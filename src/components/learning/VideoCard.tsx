@@ -93,8 +93,8 @@ export default function VideoCard({
             <span
               className="
                 flex
-                h-14
-                w-14
+                h-11
+                w-11
                 items-center
                 justify-center
                 rounded-full
@@ -109,7 +109,7 @@ export default function VideoCard({
               "
             >
               <Play
-                size={22}
+                size={18}
                 fill="currentColor"
                 className="ml-0.5"
               />
@@ -120,8 +120,8 @@ export default function VideoCard({
           <div
             className="
               absolute
-              left-4
-              top-4
+              left-3
+              top-3
               flex
               items-center
               gap-2
@@ -129,9 +129,9 @@ export default function VideoCard({
               border
               border-white/10
               bg-black/60
-              px-3
-              py-1.5
-              text-xs
+              px-2.5
+              py-1
+              text-[11px]
               font-medium
               text-white
               backdrop-blur-md
@@ -145,8 +145,8 @@ export default function VideoCard({
           <span
             className="
               absolute
-              bottom-4
-              right-4
+              bottom-3
+              right-3
               rounded-full
               bg-black/60
               px-3
@@ -161,10 +161,10 @@ export default function VideoCard({
         </div>
 
         {/* Card content */}
-        <div className="p-6">
+        <div className="p-4 sm:p-5">
           <h3
             className="
-              text-xl
+              text-lg
               font-bold
               text-white
               transition
@@ -176,7 +176,7 @@ export default function VideoCard({
 
           <p
             className="
-              mt-3
+              mt-2
               line-clamp-3
               text-sm
               leading-6
@@ -188,7 +188,7 @@ export default function VideoCard({
 
           <div
             className="
-              mt-5
+              mt-4
               flex
               items-center
               justify-between
