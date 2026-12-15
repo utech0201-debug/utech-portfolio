@@ -29,7 +29,7 @@ export default function VideoCard({
       className="
         group
         overflow-hidden
-        rounded-3xl
+        rounded-2xl
         border
         border-white/10
         bg-white/5
