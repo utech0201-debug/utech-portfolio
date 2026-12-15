@@ -5,6 +5,7 @@ on:
     branches:
       - upgrade/portfolio-foundation
       - main
+      - feat/portfolio-professional-refresh
   pull_request:
     branches:
       - main
