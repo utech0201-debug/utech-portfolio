@@ -24,7 +24,7 @@ export default function ProjectGrid() {
         </Link>
       </div>
 
-      <div className="mt-10 grid grid-cols-2 gap-3 sm:gap-4">
+      <div className="mt-10 grid gap-5 md:grid-cols-2 xl:grid-cols-3">
         {featured.map((project) => (
           <ProjectCard key={project.id} project={project} />
         ))}
