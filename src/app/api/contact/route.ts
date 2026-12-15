@@ -38,6 +38,12 @@ export async function POST(req: Request) {
       );
     }
 
+    // Use a verified sender in production. The Resend onboarding sender is a
+    // fallback for initial testing and is restricted by Resend's test-mode rules.
+    const fromEmail =
+      process.env.RESEND_FROM_EMAIL ||
+      "Portfolio Contact <onboarding@resend.dev>";
+
     // Initialize Resend only after confirming the required environment variables.
     // This allows builds and local previews to complete without email credentials.
     const resend = new Resend(apiKey);
@@ -47,7 +53,7 @@ export async function POST(req: Request) {
     const safeMessage = escapeHtml(message).replaceAll("\n", "<br />");
 
     const { error } = await resend.emails.send({
-      from: "Portfolio Contact <onboarding@resend.dev>",
+      from: fromEmail,
       to: contactEmail,
       replyTo: email,
       subject: "Portfolio Contact from " + name,
