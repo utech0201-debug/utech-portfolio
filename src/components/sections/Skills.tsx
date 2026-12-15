@@ -39,7 +39,7 @@ export default function Skills() {
           <span className="font-mono text-xs uppercase tracking-[0.18em] text-gray-600">Learning in progress</span>
         </div>
 
-        <div className="mt-10 grid gap-4 md:grid-cols-2">
+        <div className="mt-10 grid grid-cols-2 gap-3 sm:gap-4">
           {groups.map((group, index) => (
             <article
               key={group.title}
