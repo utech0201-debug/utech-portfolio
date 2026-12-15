@@ -54,6 +54,7 @@ export default async function ConnectPage({ searchParams }: ConnectPageProps) {
 
         <div className="contact-details">
           <a href="tel:+233547912435">📞 054 791 2435</a>
+          <a href="tel:+233593718268">📞 059 371 8268</a>
           <a href="mailto:utech0201@gmail.com">✉️ utech0201@gmail.com</a>
           <a href="mailto:utech.dev2@gmail.com">✉️ utech.dev2@gmail.com</a>
           <span>📍 HO, VOLTA Ghana</span>
