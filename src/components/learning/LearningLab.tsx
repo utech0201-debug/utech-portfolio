@@ -265,9 +265,9 @@ export default function LearningLab() {
                 className="
                   mt-12
                   grid
-                  gap-6
+                  gap-4
                   sm:grid-cols-2
-                  lg:grid-cols-3
+                  lg:grid-cols-2
                 "
               >
                 {filteredVideos.map((video, index) => (
