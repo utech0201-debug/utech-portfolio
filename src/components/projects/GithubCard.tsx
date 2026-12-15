@@ -61,7 +61,7 @@ export default function GithubCard({
         </h3>
 
         <SiGithub
-          size={24}
+          size={20}
           className="
             shrink-0
             text-white
