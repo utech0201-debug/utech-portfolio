@@ -138,7 +138,7 @@ export default function ProjectFilter({ projects }: Props) {
         </div>
       </div>
 
-      <div className="mt-8 grid gap-4 sm:grid-cols-2 xl:grid-cols-2">
+      <div className="mt-8 grid grid-cols-2 gap-3 sm:gap-4">
         {filteredProjects.length > 0 ? (
           filteredProjects.map((project) => (
             <ProjectCard key={project.id} project={project} />
