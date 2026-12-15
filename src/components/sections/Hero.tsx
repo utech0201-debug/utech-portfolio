@@ -2,7 +2,8 @@
 
 import { motion } from "framer-motion";
 import { ArrowDown, ArrowUpRight, Download } from "lucide-react";
-import { SiGithub, SiLinkedin } from "react-icons/si";
+import { SiGithub } from "react-icons/si";
+import { FaLinkedinIn } from "react-icons/fa";
 import ProfileCard from "./ProfileCard";
 
 export default function Hero() {
@@ -63,7 +64,7 @@ export default function Hero() {
               <SiGithub size={17} />
             </a>
             <a href="https://www.linkedin.com/in/Utech0201" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn profile" className="transition hover:text-white">
-              <SiLinkedin size={17} />
+              <FaLinkedinIn size={17} />
             </a>
             <a href="#about" className="inline-flex items-center gap-2 transition hover:text-white">
               More about me <ArrowDown size={14} />
